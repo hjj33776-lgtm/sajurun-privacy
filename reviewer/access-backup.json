@@ -1,0 +1,175 @@
+{
+ "app": "사주런",
+ "version": "2.1.2",
+ "exportedAt": "2026-12-30T08:00:00.000Z",
+ "keys": {
+  "sjp.profiles.v1": [
+   {
+    "label": "나",
+    "gender": "f",
+    "calendar": "solar",
+    "leap": false,
+    "y": 1992,
+    "m": 2,
+    "d": 17,
+    "hourKnown": true,
+    "hour": 12,
+    "minute": 0,
+    "longitude": 126.978,
+    "city": "서울",
+    "timezone": "Asia/Seoul",
+    "trueSolar": true,
+    "jasi": "tong",
+    "id": "pmy7rrgjf12h"
+   },
+   {
+    "label": "지민",
+    "gender": "f",
+    "calendar": "solar",
+    "leap": false,
+    "y": 1994,
+    "m": 6,
+    "d": 3,
+    "hourKnown": true,
+    "hour": 14,
+    "minute": 30,
+    "longitude": 126.978,
+    "city": "서울",
+    "timezone": "Asia/Seoul",
+    "trueSolar": true,
+    "jasi": "tong",
+    "id": "pmy7rrn3k42t"
+   },
+   {
+    "label": "민수",
+    "gender": "m",
+    "calendar": "solar",
+    "leap": false,
+    "y": 1990,
+    "m": 11,
+    "d": 21,
+    "hourKnown": true,
+    "hour": 8,
+    "minute": 5,
+    "longitude": 126.978,
+    "city": "서울",
+    "timezone": "Asia/Seoul",
+    "trueSolar": true,
+    "jasi": "tong",
+    "id": "pmy7rrnth3j1"
+   },
+   {
+    "label": "엄마",
+    "gender": "f",
+    "calendar": "solar",
+    "leap": false,
+    "y": 1965,
+    "m": 8,
+    "d": 12,
+    "hourKnown": false,
+    "hour": 12,
+    "minute": 0,
+    "longitude": 126.978,
+    "city": "서울",
+    "timezone": "Asia/Seoul",
+    "trueSolar": true,
+    "jasi": "tong",
+    "id": "pmy7rroj049g"
+   }
+  ],
+  "sjp.settings.v1": {
+   "theme": "dark",
+   "demoUnlocked": false,
+   "streak": {
+    "last": "2026-12-29",
+    "count": 1
+   },
+   "routine": {
+    "streak": 1,
+    "total": 1,
+    "last": "2026-12-29"
+   },
+   "notify": {
+    "enabled": false,
+    "hour": 8,
+    "minute": 0
+   }
+  },
+  "sjp.memo.v1": {
+   "bookmarks": {
+    "pmy7rrgjf12h": [
+     "temper"
+    ]
+   },
+   "open": {
+    "pmy7rrqp818n": {},
+    "pmy7rrgjf12h": {
+     "temper": true,
+     "strength": true,
+     "y2027": true,
+     "money": true
+    }
+   },
+   "read": {
+    "pmy7rrgjf12h": {
+     "temper": 1798492122743,
+     "strength": 1798492135327
+    },
+    "pmy7rroj049g": {}
+   }
+  },
+  "sjp.dreams.v1": [
+   "d43"
+  ],
+  "sjp.active.v1": "pmy7rrgjf12h",
+  "sjp.ent.v1": {
+   "tickets": 50,
+   "passUntil": "2035-12-31T00:00:00.000Z",
+   "unlocked": {
+    "chapters:pmy7rrgjf12h": {
+     "at": "2026-12-28T21:08:51.187Z",
+     "via": "ticket"
+    },
+    "tojeong:pmy7rrgjf12h": {
+     "at": "2026-12-28T21:09:01.810Z",
+     "via": "ticket"
+    },
+    "taekil:pmy7rrgjf12h": {
+     "at": "2026-12-28T21:09:16.459Z",
+     "via": "ticket"
+    },
+    "compat:pmy7rrgjf12h:pmy7rrn3k42t": {
+     "at": "2026-12-28T21:09:23.559Z",
+     "via": "ticket"
+    },
+    "tarot:1556475504:love": {
+     "at": "2026-12-28T21:09:34.359Z",
+     "via": "ticket"
+    }
+   },
+   "purchases": [
+    {
+     "sku": "sajurun_pack_5_4400",
+     "name": "별조각 5개 묶음",
+     "price": 4400,
+     "type": "consumable",
+     "tickets": 5,
+     "at": "2026-12-28T21:08:53.916Z",
+     "mode": "sandbox",
+     "orderId": "SBX-MY7RS3Z0"
+    },
+    {
+     "sku": "sajurun_single_990",
+     "name": "별조각 1개",
+     "price": 990,
+     "type": "consumable",
+     "tickets": 1,
+     "at": "2026-12-28T21:08:51.182Z",
+     "mode": "sandbox",
+     "orderId": "SBX-MY7RS1V1"
+    }
+   ],
+   "demo": false
+  }
+ }
+}
